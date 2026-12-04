@@ -4,6 +4,10 @@
 
 ## 成果
 
+- [Img2Img Workflow 筆記整理](https://app.notion.com/p/Img2Img-Workflow-3104cf38160a80af8fc9fefa049aa681)
+- [ComfyUI Flux.1 model 串接 WebUI](https://app.notion.com/p/ComfyUI-Flux-1-model-WebUI-42c9720a14b1809daafce85ccf4dccb0)
+- [Comfy UI Flux.1](https://app.notion.com/p/Comfy-UI-Flux-1-42c9720a14b180b99e0ad835803e1a16)
+
 以下為本次專案環境的測試結果。
 
 | Open WebUI 版本 | 文生圖（Text-to-Image） | 圖生圖（Image-to-Image） |
@@ -12,12 +16,6 @@
 | `v0.6.34` | 通過 | 此版本在本次測試環境中未支援 |
 
 本次使用 FLUX.2 Klein 生成影像。依 Rex 的測試紀錄，工作流程可搭配 Qwen 處理中文提示詞；在 Open WebUI 端分別選用 `GPT-oss-120B` 與 `Llama-4-Maverick-17B-128E-Instruct-FP8` 時，皆能搭配圖片工具取得預期結果。原紀錄採定性描述。
-
-### 延伸筆記
-
-- [ComfyUI 與 FLUX.1 筆記](https://app.notion.com/p/Comfy-UI-Flux-1-2fd4cf38160a80a9b608c0f9728ca9ef)
-- [ComfyUI、FLUX.1 與 Open WebUI 串接筆記](https://app.notion.com/p/ComfyUI-Flux-1-model-WebUI-2fe4cf38160a806d90e1c3feba64a526)
-- [Img2Img 圖生圖工作流程](https://app.notion.com/p/Img2Img-Workflow-3104cf38160a80af8fc9fefa049aa681)
 
 ## 工作流程與節點設定
 
